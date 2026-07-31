@@ -8,45 +8,64 @@ ChatGPT (OpenAI)
 
 ## How AI Was Used
 
-I used ChatGPT as a learning and guidance tool while building this project.
-
-The AI helped me understand FastAPI concepts, API design, project structure, and testing with pytest. It also provided explanations for Python syntax and suggested improvements during development.
+I used ChatGPT as a learning and guidance tool throughout the development of this project. It helped me understand FastAPI concepts, API design, request validation, project structure, and writing unit tests with pytest. I also used it to clarify Python concepts whenever I encountered issues during development.
 
 ---
 
-## What I Implemented
+## AI-Generated vs. My Work
 
-I manually created the project, organized the files, implemented the API endpoints, tested the application, and verified the output using Swagger UI and pytest.
+AI was mainly used to provide explanations, examples, and guidance while building the project.
 
-I also made changes based on testing results and fixed issues that occurred during development.
+I was responsible for:
+
+- Setting up the project structure
+- Implementing the API endpoints
+- Integrating the different modules
+- Running and debugging the application
+- Testing the API using Swagger UI
+- Writing and running the unit tests
+- Fixing errors encountered during development
+- Verifying that all assignment requirements were satisfied
 
 ---
 
-## Problems Faced
+## What I Validated or Changed
 
-Some challenges I encountered while building the project were:
+I did not use AI-generated code without verification.
 
-- Handling an empty `expenses.json` file, which caused a JSON decoding error.
-- Understanding how FastAPI routing works.
-- Writing unit tests using `pytest`.
-- Managing JSON file read and write operations correctly.
+After each implementation, I:
 
-These issues were resolved through debugging and testing.
+- Tested every endpoint using Swagger UI
+- Ran the complete test suite using pytest
+- Fixed issues such as JSON decoding errors caused by an empty `expenses.json` file
+- Verified that data was correctly stored and retrieved from the JSON file
+- Confirmed that the API matched the assignment requirements before committing the code
+
+---
+
+## AI Suggestions I Did Not Use
+
+Some suggestions were intentionally not included.
+
+For example:
+
+- Returning HTTP 404 when deleting a non-existent expense instead of returning a success response with a message.
+- Adding additional production-level features and complexity that were outside the scope of the assignment.
+
+I decided to keep the implementation focused on the assignment requirements and avoid introducing unnecessary changes before submission.
 
 ---
 
 ## Design Decisions
 
-- Used FastAPI because it is lightweight and easy to build REST APIs.
-- Chose JSON file storage instead of a database to match the project requirements.
-- Used UUIDs to generate unique IDs for each expense.
-- Used Pydantic models for request validation.
-- Added unit tests to verify that all endpoints work correctly.
+- FastAPI was selected because it provides automatic validation, excellent performance, and built-in API documentation.
+- A JSON file was used for storage because the assignment did not require a database.
+- UUIDs were used to generate unique identifiers for expenses.
+- Pydantic models were used for request validation.
+- Pytest was used to verify the application's functionality through automated tests.
 
 ---
 
-## Verification
+## Final Verification
 
-After implementing each feature, I tested the endpoints using Swagger UI.
-
-Finally, I wrote automated tests using `pytest`, and all tests passed successfully.
+Before submission, I manually tested all API endpoints using Swagger UI and confirmed that all automated tests passed successfully using pytest.
