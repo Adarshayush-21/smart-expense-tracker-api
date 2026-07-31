@@ -1,20 +1,27 @@
 [
     {
-        "id": "6c818f59-6e5a-4a2a-af3b-0775474d44e5",
-        "title": "string",
-        "amount": 1.0,
-        "category": "string",
+        "id": "1",
+        "title": "Lunch",
+        "amount": 250,
+        "category": "Food",
         "date": "2026-07-31"
     },
     {
-        "id": "36bc6fdf-57eb-4d1b-a976-5ad2b721905c",
-        "title": "Book",
-        "amount": 500.0,
-        "category": "Education",
+        "id": "2",
+        "title": "Bus Ticket",
+        "amount": 50,
+        "category": "Travel",
         "date": "2026-07-31"
     },
     {
-        "id": "2e70fffe-14b6-4787-878b-4794b61caa58",
+        "id": "3",
+        "title": "Movie",
+        "amount": 300,
+        "category": "Entertainment",
+        "date": "2026-07-31"
+    },
+    {
+        "id": "87a56e4e-45db-4958-aa61-85ca29e3177d",
         "title": "Book",
         "amount": 500.0,
         "category": "Education",
