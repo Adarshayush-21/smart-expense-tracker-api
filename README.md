@@ -70,7 +70,7 @@ smart-expense-tracker-api/
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Adarshayush-21/smart-expense-tracker-api.git
 ```
 
 Navigate to the project folder:
@@ -126,7 +126,11 @@ Swagger UI:
 ```
 http://127.0.0.1:8000/docs
 ```
+## API Documentation
 
+After starting the server, open the following URL in your browser to access the interactive Swagger documentation:
+
+http://127.0.0.1:8000/docs
 ---
 
 ## API Endpoints
